@@ -1,0 +1,86 @@
+{
+  "name": "rigforge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Estação de instrumentos e controladores ao vivo para PC, com link direto para o LoopForge.",
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "author": "RigForge",
+  "main": "electron/main.mjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite --port 5174 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "desktop": "electron .",
+    "dev:desktop": "electron . --dev",
+    "pack": "npm run build && electron-builder --dir",
+    "installer": "npm run build && electron-builder --win nsis"
+  },
+  "keywords": [
+    "instrument",
+    "midi",
+    "keyboard",
+    "sampler",
+    "loopstation",
+    "electron",
+    "web-audio"
+  ],
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "build": {
+    "appId": "com.rigforge.app",
+    "productName": "RigForge",
+    "copyright": "Copyright © 2026 RigForge",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/icon.ico",
+      "README.md",
+      "LICENSE",
+      "package.json"
+    ],
+    "asar": false,
+    "compression": "normal",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "executableName": "RigForge",
+      "artifactName": "RigForge-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "language": "1046",
+      "installerLanguages": [
+        "pt_BR"
+      ],
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "RigForge",
+      "runAfterFinish": true,
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}
