@@ -37,6 +37,7 @@ import { createMapView } from './ui/map';
 import { helpModalHtml, patchModalHtml, promptModalHtml, settingsModalHtml } from './ui/modals';
 import { createPadsView } from './ui/pads';
 import { createPlayView } from './ui/play';
+import { createTrainerView } from './ui/trainer';
 import type { ViewFactory, ViewInstance } from './ui/types';
 import './styles.css';
 
@@ -45,6 +46,7 @@ const VIEW_FACTORIES: Record<ViewId, ViewFactory> = {
   pads: createPadsView,
   map: createMapView,
   library: createLibraryView,
+  trainer: createTrainerView,
   live: createLiveView,
 };
 
@@ -53,6 +55,7 @@ const VIEW_META: Array<{ id: ViewId; label: string; sub: string; icon: IconName 
   { id: 'pads', label: 'PADS', sub: 'bateria', icon: 'pads' },
   { id: 'map', label: 'MAPA', sub: 'controles', icon: 'map' },
   { id: 'library', label: 'BANCO', sub: 'patches', icon: 'library' },
+  { id: 'trainer', label: 'TREINO', sub: 'guitar hero', icon: 'trainer' },
   { id: 'live', label: 'PALCO', sub: 'loopforge', icon: 'live' },
 ];
 

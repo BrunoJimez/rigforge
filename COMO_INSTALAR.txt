@@ -1,33 +1,34 @@
-RIGFORGE 1.0.0 — INSTALAÇÃO NO WINDOWS
+﻿RIGFORGE 1.1.0 â€” INSTALAÃ‡ÃƒO NO WINDOWS
 ========================================
 
-1. Dê dois cliques em: RigForge-Setup-1.0.0.exe
+1. DÃª dois cliques em: RigForge-Setup-1.1.0.exe
 
 2. Se o Windows mostrar "O Windows protegeu o computador":
-   clique em "Mais informações" e depois em "Executar assim mesmo".
-   O instalador ainda não tem assinatura digital comercial.
+   clique em "Mais informaÃ§Ãµes" e depois em "Executar assim mesmo".
+   O instalador ainda nÃ£o tem assinatura digital comercial.
 
 3. O RigForge instala em poucos segundos e cria automaticamente:
-   - atalho "RigForge" na Área de Trabalho;
+   - atalho "RigForge" na Ãrea de Trabalho;
    - atalho "RigForge" no menu Iniciar.
 
-4. Abra o atalho e clique em LIGAR. O teclado, o mouse e o gamepad já
+4. Abra o atalho e clique em LIGAR. O teclado, o mouse e o gamepad jÃ¡
    funcionam como instrumento.
 
 PARA USAR O LINK COM O LOOPFORGE
-- Instale também o LoopForge neste computador e abra-o.
+- Instale tambÃ©m o LoopForge neste computador e abra-o.
 - Com as duas janelas abertas, o RigForge conecta sozinho na mesa.
-- No LoopForge, o RigForge aparece como entrada de áudio "RigForge (link)".
+- No LoopForge, o RigForge aparece como entrada de Ã¡udio "RigForge (link)".
 - Na tela PALCO do RigForge, use "MODO PALCO" para deixar as duas
   janelas lado a lado.
 
-Não é necessário instalar Node.js, abrir terminal ou usar o navegador.
+NÃ£o Ã© necessÃ¡rio instalar Node.js, abrir terminal ou usar o navegador.
 
 REQUISITOS
 - Windows 10 ou 11, 64 bits.
-- Áudio do sistema (o RigForge sintetiza e toca o som no próprio PC).
-- Controlador MIDI e gamepad são opcionais (plug and play).
-- O LoopForge é opcional: o RigForge funciona sozinho.
+- Ãudio do sistema (o RigForge sintetiza e toca o som no prÃ³prio PC).
+- Controlador MIDI e gamepad sÃ£o opcionais (plug and play).
+- O LoopForge Ã© opcional: o RigForge funciona sozinho.
 
 DESINSTALAR
-Configurações do Windows > Aplicativos > RigForge > Desinstalar.
+ConfiguraÃ§Ãµes do Windows > Aplicativos > RigForge > Desinstalar.
+

@@ -170,7 +170,7 @@ export class QwertyInput {
       this.handlers.patch(-1);
       return;
     }
-    if (/^F[1-5]$/.test(event.code)) {
+    if (/^F[1-6]$/.test(event.code)) {
       event.preventDefault();
       this.handlers.view(Number(event.code.slice(1)) - 1);
       return;

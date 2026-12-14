@@ -154,6 +154,10 @@ export function helpModalHtml(_app: RigApp): string {
           <p>Abra o LoopForge primeiro e mantenha a janela aberta. O RigForge conecta sozinho em <code>127.0.0.1:4700</code>. O áudio estéreo do RigForge entra na via de gravação do LoopForge. No <b>PALCO</b>, toque, ajuste BPM e grave as 8 faixas sem sair da tela.</p>
         </section>
         <section>
+          <h3>${icon('bolt', 17)} Treino estilo Guitar Hero</h3>
+          <p>Na tela <b>TREINO</b>, importe uma música (e a letra, se quiser), analise e monte a pista. As notas descem em 5 pistas nas teclas <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> <kbd>J</kbd> <kbd>K</kbd>; a letra aparece para cantar junto e o treinador comenta a performance. Use o modo ensaio (50%/75%) para desacelerar sem mudar o tom. Na aba <b>Aprender</b> dá para gerar músicas novas e fazer lições curtas.</p>
+        </section>
+        <section>
           <h3>${icon('bolt', 17)} Dicas de palco</h3>
           <p>Use <b>Hold</b> para segurar acordes, o <b>arpejador</b> para criar movimento e as <b>cenas</b> para trocar patch, escala e oitava com um toque. O modo <b>PALCO</b> abre as duas janelas lado a lado e deixa os controles grandes.</p>
         </section>

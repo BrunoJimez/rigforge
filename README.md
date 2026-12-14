@@ -33,6 +33,14 @@ telas de toque e para levar no backpack.
   - MIDI (controladores e teclados USB)
 - **Arpejador** (modo, divisão, oitavas, gate)
 - **Pitch bend e modulação** em tiras touch
+- **Treino (Guitar Hero)**: importe uma música, receba a análise (tempo, tonalidade,
+  acordes, seções, melodia e bateria) e toque junto numa pista de 5 teclas com letra,
+  pontuação e um treinador ao seu lado
+  - Modos melodia, bateria ou completo, com níveis fácil/médio/difícil
+  - Letra importada (.lrc ou .txt) cantada na tela junto com a música
+  - Modo ensaio em 50%/75% da velocidade
+  - Geração de músicas novas por gênero, com letra e mapa de teclas
+  - Lições rápidas de escala, acorde, arpejo e pentatônica
 - **Link ao vivo com o LoopForge** via WebSocket local: áudio PCM estéreo,
   estado da mesa, transporte e gravação nas 8 faixas
 - **Modo Palco**: abre o LoopForge ao lado do RigForge em tela dividida
@@ -47,11 +55,12 @@ telas de toque e para levar no backpack.
 | **Pads** | Grade de pads de bateria e edição de cada pad |
 | **Mapa** | Mapeamento de teclado, gamepad, MIDI e atalhos |
 | **Banco** | Navegação de patches, banco de samples, importação e atribuição |
+| **Treino** | Guitar Hero: análise de música importada, pista de teclas, letra e coach |
 | **Palco** | Cenas, transporte do LoopForge, 8 faixas e Modo Palco |
 
 ## Controles rápidos
 
-- `F1`–`F5` trocam de tela
+- `F1`–`F6` trocam de tela
 - `Esc` pânico (desliga todas as notas)
 - `Espaço` hold (segura as notas)
 - `↑`/`↓` patch anterior/seguinte
@@ -75,9 +84,30 @@ O mapa completo (incluindo gamepad e MIDI) fica na tela **Mapa**.
 O RigForge também toca localmente, com baixa latência. Se você monitorar o RigForge pelo
 LoopForge, cuidado com eco: ouça por um dos dois, não pelos dois.
 
+## Treino (Guitar Hero)
+
+A tela **Treino** faz a engenharia reversa de uma música e transforma em prática:
+
+1. **Importar**: solte um WAV/MP3/OGG e, se quiser, a letra (`.lrc` com tempos ou `.txt`).
+2. **Analisar**: o RigForge encontra o pulso e o BPM, a tonalidade, os acordes, as seções,
+   a melodia e os golpes de bateria. O raio-X mostra tudo num mapa da música.
+3. **Montar treino**: escolha melodia, bateria ou completo, e o nível.
+4. **Tocar**: as notas descem em 5 pistas, mapeadas em `D F G J K`. A letra da música
+   aparece na frente para cantar junto, e o treinador comenta o que fazer. O placar mostra
+   pontos, combo e precisão.
+
+Ajustes que ajudam:
+
+- **Modo ensaio**: 50% ou 75% da velocidade, sem mudar o tom.
+- **Base**: volume da música original (o RigForge toca as suas teclas por cima).
+- **Voz**: o treinador fala em voz alta (usa a voz do sistema, pt-BR).
+
+Na aba **Aprender** você gera músicas novas por gênero (cada uma com letra e mapa de
+teclas próprio) e faz lições curtas de escala, acorde, arpejo e pentatônica.
+
 ## Instalação (Windows)
 
-O instalador `RigForge-Setup-1.0.0.exe` instala só para o usuário atual, cria atalhos na
+O instalador `RigForge-Setup-1.1.0.exe` instala só para o usuário atual, cria atalhos na
 área de trabalho e no menu Iniciar e abre o RigForge ao terminar. Veja
 [COMO_INSTALAR.txt](COMO_INSTALAR.txt) para o passo a passo.
 

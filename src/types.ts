@@ -239,7 +239,7 @@ export interface LinkStatus {
   lastError: string | null;
 }
 
-export type ViewId = 'play' | 'pads' | 'map' | 'library' | 'live';
+export type ViewId = 'play' | 'pads' | 'map' | 'library' | 'trainer' | 'live';
 
 export interface GamepadBinding {
   action: string;

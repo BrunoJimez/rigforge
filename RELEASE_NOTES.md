@@ -1,28 +1,35 @@
-# RigForge 1.0.0
+# RigForge 1.1.0
 
-Primeira versão do RigForge: estação de instrumentos e controladores ao vivo para PC,
-com link direto para o LoopForge.
+Treino estilo Guitar Hero: engenharia reversa musical dentro do RigForge.
 
-## Instrumento
+## Novidades
 
-- Cinco motores: sintetizador subtrativo, FM, baixo, bateria e sampler multiamostra.
-- 34 patches de fábrica (101–802), 8 cenas e 8 macros por patch.
-- Teclado QWERTY de duas oitavas, mouse, gamepad e MIDI.
-- Arpejador, tiras de pitch/modulação, hold e pânico.
-- Pads de bateria e edição de zonas do sampler.
-- Banco de samples em IndexedDB com importação de arquivos e gravação pelo microfone.
+- **Nova tela TREINO** (F5), com três abas: Importar, Tocar e Aprender.
+- **Importação de música** em WAV, MP3, OGG ou M4A, com letra opcional em
+  `.lrc` (tempos respeitados) ou `.txt`.
+- **Análise musical local** com FFT: BPM e grade de pulso, tonalidade, progressão
+  de acordes, seções (intro, verso, refrão, ponte, final), melodia monofônica e
+  golpes de bateria classificados em bumbo, caixa, chimbal e percussão.
+- **Pista de 5 teclas** (`D F G J K`) com notas caindo, linha de acerto, combo,
+  precisão, pontuação e julgamentos (Perfeito, Ótimo, Bom, OK).
+- **Letra na tela** para cantar junto, sincronizada com a música.
+- **Treinador** ao lado: dicas por seção, por combo e por tecla que está errando,
+  com opção de voz (pt-BR do sistema).
+- **Modos**: melodia, bateria ou completo; níveis fácil, médio e difícil.
+- **Modo ensaio** em 50% ou 75% da velocidade (sem mudar o tom).
+- **Gerador de músicas**: escolha o gênero, gere uma música nova com base,
+  letra e mapa de teclas e toque junto.
+- **Lições rápidas**: escala maior, acorde menor, arpejo e pentatônica.
+- O Modo Palco agora é F6.
 
-## Link com o LoopForge
+## Correções e ajustes
 
-- Áudio PCM estéreo do RigForge entra na mesa pelo `WS /ws/rig` como a
-  entrada “RigForge (link)”.
-- Estado da mesa, transporte e gravação das 8 faixas no próprio RigForge.
-- Jitter buffer de ~45 ms e compensação circular de latência nas gravações.
-- Modo Palco abre as duas janelas lado a lado.
+- Link com o LoopForge mantido (WS /ws/rig).
+- Seleção automática de patch adequado ao treino (kit de bateria para bateria,
+  teclas/lead para melodia).
 
 ## Instalação
 
 - Windows 10/11 64 bits.
-- Instalador único (`RigForge-Setup-1.0.0.exe`), por usuário, com atalhos na
+- Instalador único (`RigForge-Setup-1.1.0.exe`), por usuário, com atalhos na
   Área de Trabalho e no menu Iniciar.
-- Requer o LoopForge 1.1.0 ou mais novo para o link ao vivo.

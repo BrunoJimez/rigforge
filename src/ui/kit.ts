@@ -29,7 +29,8 @@ export type IconName =
   | 'linkOff'
   | 'minimize'
   | 'maximize'
-  | 'search';
+  | 'search'
+  | 'trainer';
 
 const PATHS: Record<IconName, string> = {
   play: '<path d="M8 5.5v13l11-6.5-11-6.5z" fill="currentColor" stroke="none"/>',
@@ -63,6 +64,7 @@ const PATHS: Record<IconName, string> = {
   minimize: '<path d="M5 12h14"/>',
   maximize: '<rect x="5" y="5" width="14" height="14" rx="1"/>',
   search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.3 15.3L21 21"/>',
+  trainer: '<path d="M9 17.5V5l10-2v11.5"/><ellipse cx="6.3" cy="17.6" rx="2.9" ry="2.4"/><ellipse cx="16.3" cy="14.7" rx="2.9" ry="2.4"/>',
 };
 
 export function icon(name: IconName, size = 18, cls = ''): string {
