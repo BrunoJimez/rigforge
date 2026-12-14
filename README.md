@@ -20,7 +20,7 @@ telas de toque e para levar no backpack.
   - Baixo
   - Bateria (drum kits por notas)
   - Sampler multiamostra com zonas por tecla
-- **88 patches de fábrica** com códigos de 3 dígitos (101–802), organizados por categoria
+- **34 patches de fábrica** com códigos de 3 dígitos (101–802), organizados por categoria
 - **8 cenas** para trocar patch, macros e configuração durante a apresentação
 - **8 macros** por patch com nomes editáveis
 - **Pads de bateria** com kit por notas e editor de zona do sampler
